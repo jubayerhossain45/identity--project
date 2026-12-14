@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jubayer Abir — Developer</title>
+  <meta name="description" content="Jubayer Abir, developer. Fast, clean websites and apps that people enjoy using.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true"><i></i>REC <span id="timecode">00:00:00:00</span></div>
+  <div class="progress" id="progress"></div>
+
+  <nav class="nav" id="nav">
+    <a class="nav__name" href="#top">Home</a>
+    <a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a>
+    <a class="nav__cta" href="#contact">Let’s talk</a>
+  </nav>
+
+  <header class="hero wrap" id="top">
+    <div class="hero__text">
+      <p class="badge"><i></i>Available for new projects</p>
+      <h1>Jubayer<br>Abir</h1>
+      <p class="role">Developer</p>
+      <p class="lead">I build fast, clean websites and apps that people enjoy using.</p>
+      <div class="actions">
+        <a class="btn btn--light" href="#work">See my work</a>
+        <a class="btn" href="#contact">Start a project</a>
+      </div>
+      <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>MongoDB</li><li>Express</li><li>Git</li></ul>
+    </div>
+
+    <div class="stage" id="stage">
+      <svg class="lanyard" aria-hidden="true">
+        <path id="strapPath" class="lanyard__strap" d=""/>
+        <text class="lanyard__text"><textPath href="#strapPath" id="strapText"></textPath></text>
+      </svg>
+      <div class="card" id="card" role="img" aria-label="ID card of Jubayer Abir. You can drag it.">
+        <div class="card__inner">
+          <div class="card__clip" aria-hidden="true"></div>
+          <div class="card__slot" aria-hidden="true"></div>
+          <div class="card__head"><span>CREW PASS</span><span class="card__rec"><i></i>REC</span></div>
+          <div class="card__photo">
+            <img src="assets/card.webp" alt="" draggable="false">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          </div>
+          <div class="card__role">Developer</div>
+          <div class="card__name">Jubayer Abir</div>
+          <div class="card__foot" aria-hidden="true"><span>ID · 2026 · JA-01</span><span class="card__bars"></span></div>
+        </div>
+      </div>
+      <p class="hint" id="hint">Grab the card ↑</p>
+    </div>
+  </header>
+
+  <div class="strip" aria-label="Skills"><div class="strip__track" id="strip"></div></div>
+
+  <section class="wrap" id="work">
+    <p class="label">01 — Selected work</p>
+    <h2>Projects.</h2>
+    <div class="grid" id="projects"></div>
+  </section>
+
+  <section class="wrap" id="process">
+    <p class="label">02 — Process</p>
+    <h2>How a project comes together.</h2>
+    <ol class="steps">
+      <li><b>01</b><h3>Understand</h3><p>Goals, users and what the project really needs.</p></li>
+      <li><b>02</b><h3>Design</h3><p>A simple structure and a clean interface.</p></li>
+      <li><b>03</b><h3>Build</h3><p>Clear code, responsive on every screen.</p></li>
+      <li><b>04</b><h3>Polish &amp; ship</h3><p>Speed, testing and going live.</p></li>
+    </ol>
+  </section>
+
+  <section class="wrap about" id="about">
+    <figure>
+      <button class="photo" id="photo" type="button" aria-pressed="false" aria-label="Show the photo in colour">
+        <img class="photo__bw" src="assets/about.webp" alt="Jubayer Abir sitting on a motorbike" loading="lazy" draggable="false">
+        <img class="photo__color" src="assets/about.webp" alt="" loading="lazy" draggable="false">
+      </button>
+      <figcaption>Hover the photo · tap on phones</figcaption>
+    </figure>
+    <div>
+      <p class="label">03 — About</p>
+      <h2>Hello, I’m Jubayer.</h2>
+      <p class="lead">I’m Jubayer Abir, a developer who likes turning ideas into fast, clean and easy-to-use websites. I care about clear code, smooth performance and the small details.</p>
+      <ul class="chips"><li>Problem solving</li><li>Clean code</li><li>Performance</li></ul>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <div class="contact">
+      <p class="label">04 — Contact</p>
+      <h2>Let’s build something worth using.</h2>
+      <div id="contactRows"></div>
+    </div>
+    <footer>© 2026 Jubayer Abir · 3D button: Venom Button by exteestudio (MIT)</footer>
+  </section>
+
+  <iframe class="venom-frame" id="venomFrame" title="Let's collab button" aria-hidden="true" tabindex="-1"></iframe>
+  <a class="venom-hit" id="venomHit" href="#contact">let’s collab</a>
+  <div class="cursor" aria-hidden="true"><i class="halo"></i><i class="ring"></i><i class="dot"></i></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
