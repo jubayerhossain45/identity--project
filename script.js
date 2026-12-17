@@ -5,9 +5,9 @@ const CONTENT = {
   socials: { GitHub: "", LinkedIn: "", Facebook: "" }, // full links
   projects: [     // newest first. image example: "assets/project1.webp"
     { title: "Jahan's Crochet · Handmade Boutique", link: "https://jahan-s-crochet.vercel.app", image: "assets/project1.jpeg" },
-    { title: "Project coming soon", link: "", image: "" },
-    { title: "Project coming soon", link: "", image: "" },
-    { title: "Project coming soon", link: "", image: "" },
+    { title: "Project coming soon", link: "", image: "assets/project2.png" },
+    { title: "Project coming soon", link: "", image: "assets/project3.png" },
+    { title: "Project coming soon", link: "", image: "assets/project4.png" },
   ],
   skills: ["Web development", "UI building", "Responsive design", "APIs", "Clean code", "Performance"],
 };
